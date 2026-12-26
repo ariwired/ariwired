@@ -1,13 +1,13 @@
 <p align="right"><b>English</b> · <a href="README-pt.md">Português</a></p>
 
-<a href="https://ariwired.github.io/portifolio/?lang=en">
+<a href="https://ariwired.github.io/portfolio/?lang=en">
   <img src="assets/banner.gif" width="100%" alt="Pixel art desk by a window with the city at nightfall: pictures of a neural network, a campfire and a rocket taking off at night, books on artificial intelligence, gamedev, neural networks and IoT on top of a laptop, a small circuit board, sensors, jumper wires, a gamepad, coffee, a monitor with code, a robot being assembled, a multimeter, electronics tools, a lamp, a puzzle cube and a plant."/>
 </a>
 
 <h1 align="center">Welcome to my profile!</h1>
 
 <p align="center">
-  <a href="https://ariwired.github.io/portifolio/?lang=en"><img src="assets/portfolio-en.png" height="44" alt="View my portfolio"/></a>
+    <a href="https://ariwired.github.io/portfolio/?lang=en"><img src="assets/portfolio-en.png" height="44" alt="View my portfolio"/></a>
 </p>
 
 <p align="center">
@@ -18,11 +18,11 @@
 
 ## About me
 
-I have a degree in Systems Analysis and Development from IFPE, in Brazil, and I research artificial intelligence applied to health and IoMT. I am Head of AI at the software factory startup [Kyu Corp](https://github.com/KyuCorporation), I develop back-end systems and I am also a game developer.
+I have a degree in Systems Analysis and Development from IFPE, in Brazil, and I research artificial intelligence applied to health and IoMT. I am Head of AI at the software factory startup [Kyu Corp](https://github.com/KyuCorporation), I develop full-stack systems and I am also a game developer.
 
 - **Research:** as a PIBITI fellow, I researched explainable AI for detecting cervical cancer cells. The paper was accepted by the [Journal of Health Informatics](https://doi.org/10.59681/2175-4411.v18.iespecial.2026.1880).
 - **Outreach:** I was an outreach fellow on [Guardião dos Oceanos](https://ariwired.itch.io/guardiao-oceanos), an educational game about environmental change.
-- **Games:** I founded and lead the first game development group at IFPE, and we have already made games.
+- **Games:** I founded and lead the first study group at IFPE Campus Palmares, focused on game development, and we have already made games.
 
 #### Admissions
 
