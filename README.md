@@ -26,7 +26,7 @@ I have a degree in Systems Analysis and Development from IFPE, in Brazil, and I 
 
 #### Admissions
 
-- 10th place in the UFRPE master's admission
+- 10th place in the UFRPE master's program admission
 - Admitted to the master's program at UFPE
 
 <p align="center">
@@ -117,6 +117,8 @@ I have a degree in Systems Analysis and Development from IFPE, in Brazil, and I 
   <img src="assets/stack-aws.svg" height="36" alt="AWS" title="AWS"/>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="36" alt="Azure" title="Azure"/>
 </p>
+
+---
 
 <p align="center">
   <img src="https://steamuserimages-a.akamaihd.net/ugc/790858329433082572/7AFB90944739524B66E931AC5ED409ED84BA09B6/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false" alt="Katana ZERO GIF" width="80%"/>
