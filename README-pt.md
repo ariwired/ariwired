@@ -1,13 +1,13 @@
 <p align="right"><a href="README.md">English</a> · <b>Português</b></p>
 
-<a href="https://ariwired.github.io/portifolio/?lang=pt">
+<a href="https://ariwired.github.io/portfolio/?lang=pt">
   <img src="assets/banner.gif" width="100%" alt="Mesa em pixel art ao lado de uma janela com a cidade anoitecendo: quadros de rede neural, fogueira e foguete decolando à noite, livros de inteligência artificial, gamedev, redes neurais e IoT em cima de um notebook, uma placa pequena, sensores, jumpers, controle, café, monitor com código, robô em montagem, multímetro, ferramentas de eletrônica, luminária, cubo mágico e planta."/>
 </a>
 
 <h1 align="center">Bem-vindo(a) ao meu perfil!</h1>
 
 <p align="center">
-  <a href="https://ariwired.github.io/portifolio/?lang=pt"><img src="assets/portfolio-pt.png" height="44" alt="Ver meu portfólio"/></a>
+  <a href="https://ariwired.github.io/portfolio/?lang=pt"><img src="assets/portfolio-pt.png" height="44" alt="Ver meu portfólio"/></a>
 </p>
 
 <p align="center">
@@ -18,11 +18,11 @@
 
 ## Sobre mim
 
-Sou graduada em Análise e Desenvolvimento de Sistemas pelo IFPE e pesquiso inteligência artificial aplicada à saúde e IoMT. Sou Head de IA da startup de fábrica de software [Kyu Corp](https://github.com/KyuCorporation), desenvolvo sistemas back-end e também sou desenvolvedora de jogos.
+Sou graduada em Análise e Desenvolvimento de Sistemas pelo IFPE e pesquiso inteligência artificial aplicada à saúde e IoMT. Sou Head de IA da startup de fábrica de software [Kyu Corp](https://github.com/KyuCorporation), desenvolvo sistemas full-stack e também sou desenvolvedora de jogos.
 
 - **Pesquisa:** fui bolsista PIBITI, pesquisando IA explicável para a detecção de células do câncer do colo do útero. O artigo foi aprovado no periódico [Journal of Health Informatics](https://doi.org/10.59681/2175-4411.v18.iespecial.2026.1880).
 - **Extensão:** fui extensionista no [Guardião dos Oceanos](https://ariwired.itch.io/guardiao-oceanos), um jogo educativo sobre mudanças ambientais.
-- **Jogos:** fundei e lidero o primeiro grupo de desenvolvimento de jogos do IFPE, e já fizemos jogos.
+- **Jogos:** fundei e lidero o primeiro grupo de estudos do IFPE Campus Palmares, focado em desenvolvimento de jogos, e já fizemos jogos.
 
 #### Aprovações
 
